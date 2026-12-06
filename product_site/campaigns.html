@@ -36,28 +36,12 @@
     </p>
 <div class="section">
 <h2>Campaign List</h2>
+<p>Try joining or leaving a campaign to update its player count. Changes reset when the page reloads.</p>
 <table id="campaignTable">
-<tr>
-<th>Campaign</th>
-<th>Dungeon Master</th>
-<th>Players</th>
-</tr>
-<tr class="campaign-row" data-campaign="true">
-<td>Dragon's Keep</td>
-<td>Alex</td>
-<td>5</td>
-</tr>
-<tr class="campaign-row" data-campaign="true">
-<td>Lost Kingdom</td>
-<td>Sam</td>
-<td>4</td>
-</tr>
-<tr class="campaign-row" data-campaign="true">
-<td>Dark Woods</td>
-<td>Chris</td>
-<td>6</td>
-</tr>
+<thead><tr><th>Campaign</th><th>Dungeon Master</th><th>Players</th><th>Open Seats</th><th>Actions</th></tr></thead>
+<tbody id="campaignTableBody"></tbody>
 </table>
+<p id="campaignStatus" aria-live="polite"></p>
 </div>
 <div class="section">
 <h2>Find a Campaign</h2>
@@ -90,5 +74,5 @@
 <br/><br/>
 <hr/>
 <p>Party Ledger</p>
-</div><script src="js/campaign-search.js"></script><script src="js/decisions-loops.js"></script><script src="js/events.js"></script></body>
+</div><script src="js/objects.js"></script><script src="js/campaign-search.js"></script><script src="js/decisions-loops.js"></script><script src="js/events.js"></script></body>
 </html>
