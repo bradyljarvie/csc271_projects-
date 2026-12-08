@@ -1,78 +1,221 @@
 
 <!DOCTYPE html>
-
 <html lang="en">
+
 <head>
-<meta charset="utf-8"/>
-<title>Party Ledger - Campaigns</title>
-<link href="css/style.css" rel="stylesheet" type="text/css"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/></head>
-<body><div class="header"><img alt="Party Ledger logo" class="logo" src="images/Jarvie_Logo(1).png"/><h1 class="site-title">Party Ledger</h1><div class="navigation"><a href="cover_page.html">Home</a><a class="active" href="campaigns.html">Campaigns</a><a href="notes.html">Notes</a></div></div><div class="content">
-<h1>Campaigns</h1>
-<p>
-        Find and explore Dungeons and Dragons campaigns
-        with Party Ledger.
-    </p>
-<div class="section">
-<h2>Featured Campaigns</h2>
-<p>
-            Check out campaigns created and shared
-            by other players.
+    <meta charset="utf-8"/>
+    <title>Party Ledger - Campaigns</title>
+    <link href="css/style.css" rel="stylesheet" type="text/css"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+</head>
+
+<body>
+
+    <div class="header">
+        <img alt="Party Ledger logo" class="logo" src="images/Jarvie_Logo(1).png"/>
+        <h1 class="site-title">Party Ledger</h1>
+
+        <div class="navigation">
+            <a href="cover_page.html">Home</a>
+            <a class="active" href="campaigns.html">Campaigns</a>
+            <a href="notes.html">Notes</a>
+        </div>
+    </div>
+
+    <div class="content">
+
+        <h1>Campaigns</h1>
+
+        <p>
+            Find and explore Dungeons and Dragons campaigns
+            with Party Ledger.
         </p>
-<img alt="A Dungeons and Dragons campaign" class="content-image" src="images/dnd_campaign.jpg"/>
-</div>
-<div class="section">
-<h2>Search for Campaigns</h2>
-<p>
-            Search for a campaign that fits your
-            interests and play style.
+
+        <div class="section">
+
+            <h2>Featured Campaigns</h2>
+
+            <p>
+                Check out campaigns created and shared
+                by other players.
+            </p>
+
+            <img alt="A Dungeons and Dragons campaign"
+                 class="content-image"
+                 src="images/dnd_campaign.jpg"/>
+
+        </div>
+
+        <div class="section">
+
+            <h2>Search for Campaigns</h2>
+
+            <p>
+                Search for a campaign that fits your
+                interests and play style.
+            </p>
+
+            <img alt="A group of Dungeons and Dragons adventurers"
+                 class="content-image"
+                 src="images/dnd_party.jpg"/>
+
+            <div class="campaign-search">
+
+                <label for="campaignSearch">Search by campaign name:</label>
+
+                <input id="campaignSearch"
+                       placeholder="Enter a campaign name"
+                       type="text"/>
+
+                <p id="searchResults"></p>
+                <p id="searchMessage"></p>
+
+            </div>
+
+        </div>
+
+        <h2>Trending Campaigns</h2>
+
+        <p>
+            Discover campaigns that are currently
+            popular with players.
         </p>
-<img alt="A group of Dungeons and Dragons adventurers" class="content-image" src="images/dnd_party.jpg"/>
-<div class="campaign-search"><label for="campaignSearch">Search by campaign name:</label> <input id="campaignSearch" placeholder="Enter a campaign name" type="text"/> <p id="searchResults"></p> <p id="searchMessage"></p></div></div>
-<h2>Trending Campaigns</h2>
-<p>
-        Discover campaigns that are currently
-        popular with players.
-    </p>
-<div class="section">
-<h2>Campaign List</h2>
-<p>Try joining or leaving a campaign to update its player count. Changes reset when the page reloads.</p>
-<table id="campaignTable">
-<thead><tr><th>Campaign</th><th>Dungeon Master</th><th>Players</th><th>Open Seats</th><th>Actions</th></tr></thead>
-<tbody id="campaignTableBody"></tbody>
-</table>
-<p id="campaignStatus" aria-live="polite"></p>
-</div>
-<div class="section">
-<h2>Find a Campaign</h2>
-<form action="#" id="recommendationForm" method="get">
-<label for="name">Your Name:</label>
-<p class="field-feedback" id="nameFeedback" aria-live="polite"></p>
-<input id="name" name="name" required="" type="text"/>
-<br/><br/>
-<label for="campaign">Campaign Name:</label>
-<p class="field-feedback" id="campaignFeedback" aria-live="polite"></p>
-<input id="campaign" name="campaign" type="text"/>
-<br/><br/>
-<p>Experience Level:</p>
-<input id="beginner" name="experience" type="radio" value="beginner"/>
-<label for="beginner">Beginner</label>
-<input id="experienced" name="experience" type="radio" value="experienced"/>
-<label for="experienced">Experienced</label>
-<br/><br/>
-<input id="dm" name="dm" type="checkbox" value="dm"/>
-<label for="dm">
-                I am interested in being a Dungeon Master
-            </label>
-<br/><br/>
-<input type="submit" value="Find My Campaign"/>
-</form><p aria-live="polite" id="recommendationResult"></p><div class="section"><h2>Campaign Recommendations</h2><button type="button" id="toggleRecommendations">Hide Campaign Styles</button><div id="campaignStyles"><p>Here are a few campaign styles you can explore:</p><ul id="recommendationList"></ul><p id="recommendationCount"></p></div></div>
-</div>
-<h2>Learn More About Dungeons and Dragons</h2>
-<iframe allowfullscreen="" height="315" src="https://www.youtube.com/embed/VJ8rLs3yuZU?si=x-_zwj7Kf679xVC_" title="Dungeons and Dragons Video" width="560">
-</iframe>
-<br/><br/>
-<hr/>
-<p>Party Ledger</p>
-</div><script src="js/objects.js"></script><script src="js/campaign-search.js"></script><script src="js/decisions-loops.js"></script><script src="js/events.js"></script></body>
+
+        <div class="section">
+
+            <h2>Campaign List</h2>
+
+            <p>
+                Try joining or leaving a campaign to update its player count.
+                Changes reset when the page reloads.
+            </p>
+
+            <table id="campaignTable">
+
+                <thead>
+                    <tr>
+                        <th>Campaign</th>
+                        <th>Dungeon Master</th>
+                        <th>Players</th>
+                        <th>Open Seats</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="campaignTableBody"></tbody>
+
+            </table>
+
+            <p id="campaignStatus" aria-live="polite"></p>
+
+        </div>
+
+        <div class="section">
+
+            <h2>Find a Campaign</h2>
+
+            <form action="#" id="recommendationForm" method="get">
+
+                <label for="name">Your Name:</label>
+
+                <p class="field-feedback"
+                   id="nameFeedback"
+                   aria-live="polite"></p>
+
+                <input id="name" name="name" required="" type="text"/>
+
+                <br/><br/>
+
+                <label for="campaign">Campaign Name:</label>
+
+                <p class="field-feedback"
+                   id="campaignFeedback"
+                   aria-live="polite"></p>
+
+                <input id="campaign" name="campaign" type="text"/>
+
+                <br/><br/>
+
+                <p>Experience Level:</p>
+
+                <input id="beginner"
+                       name="experience"
+                       type="radio"
+                       value="beginner"/>
+
+                <label for="beginner">Beginner</label>
+
+                <input id="experienced"
+                       name="experience"
+                       type="radio"
+                       value="experienced"/>
+
+                <label for="experienced">Experienced</label>
+
+                <br/><br/>
+
+                <input id="dm"
+                       name="dm"
+                       type="checkbox"
+                       value="dm"/>
+
+                <label for="dm">
+                    I am interested in being a Dungeon Master
+                </label>
+
+                <br/><br/>
+
+                <input type="submit" value="Find My Campaign"/>
+
+            </form>
+
+            <p aria-live="polite" id="recommendationResult"></p>
+
+            <div class="section">
+
+                <h2>Campaign Recommendations</h2>
+
+                <button type="button" id="toggleRecommendations">
+                    Hide Campaign Styles
+                </button>
+
+                <div id="campaignStyles">
+
+                    <p>Here are a few campaign styles you can explore:</p>
+
+                    <ul id="recommendationList"></ul>
+
+                    <p id="recommendationCount"></p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <h2>Learn More About Dungeons and Dragons</h2>
+
+        <iframe
+            allowfullscreen=""
+            height="315"
+            src="https://www.youtube.com/embed/VJ8rLs3yuZU?si=x-_zwj7Kf679xVC_"
+            title="Dungeons and Dragons Video"
+            width="560">
+        </iframe>
+
+        <br/><br/>
+
+        <hr/>
+
+        <p>Party Ledger</p>
+
+    </div>
+
+    <script src="js/objects.js"></script>
+    <script src="js/campaign-search.js"></script>
+    <script src="js/decisions-loops.js"></script>
+    <script src="js/events.js"></script>
+
+</body>
+
 </html>
